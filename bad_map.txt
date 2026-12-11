@@ -1,0 +1,10 @@
+# bad_map.txt: a small map with deliberate mistakes
+PLACE,Library,PLACE
+PLACE,Library,PLACE
+PLACE,Canteen,SPACESHIP
+PLACE,Canteen,PLACE
+PLACE,Garden,PLACE
+PATH,Library,Canteen,abc
+PATH,Library,Cafeteria,40
+PATH,Library,Canteen,40
+HELLO
