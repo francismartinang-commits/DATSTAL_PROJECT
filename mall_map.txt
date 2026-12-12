@@ -1,0 +1,33 @@
+# City Mall: a different set of places, to test the program with other data
+#   PLACE,<name>,<TYPE>
+#   PATH,<place A>,<place B>,<distance in meters>
+
+PLACE,Main Entrance,PLACE
+PLACE,Atrium,PLACE
+PLACE,Food Hall,PLACE
+PLACE,Cinema,PLACE
+PLACE,Bookstore,PLACE
+PLACE,Parking Lot,PLACE
+PLACE,Rooftop Deck,PLACE
+PLACE,Loading Dock,PLACE
+PLACE,North Stairs,STAIRS
+PLACE,Mall Elevator,ELEVATOR
+PLACE,Restroom (Men),CR_M
+PLACE,Restroom (Women),CR_F
+PLACE,Stockroom (Staff Only),FORBIDDEN
+
+PATH,Parking Lot,Main Entrance,40
+PATH,Main Entrance,Atrium,30
+PATH,Atrium,Food Hall,50
+PATH,Atrium,Bookstore,60
+PATH,Atrium,Mall Elevator,35
+PATH,Food Hall,Restroom (Men),15
+PATH,Restroom (Men),Cinema,20
+PATH,Bookstore,Cinema,70
+PATH,Bookstore,Restroom (Women),10
+PATH,Restroom (Women),North Stairs,12
+PATH,Main Entrance,Stockroom (Staff Only),20
+PATH,Stockroom (Staff Only),Cinema,30
+PATH,Stockroom (Staff Only),Loading Dock,25
+PATH,Mall Elevator,Rooftop Deck,45
+PATH,North Stairs,Rooftop Deck,55
