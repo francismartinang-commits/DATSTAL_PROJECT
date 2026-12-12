@@ -13,11 +13,13 @@ public class Week2Test {
     /** Meters of the edge from one place to another, or -1 if none. */
     static int weight(String from, String to) {
         int a = DLSUMapFinder.find(from), b = DLSUMapFinder.find(to);
-        for (DLSUMapFinder.Edge e = DLSUMapFinder.adj[a]; e != null; e = e.next)
+        for (DLSUMapFinder.Edge e = DLSUMapFinder.adj[a]; e != null;
+             e = e.next)
             if (e.to == b) return e.w;
         return -1;
     }
 
+    /** Run every Week 2 check and print the result. */
     public static void main(String[] args) throws IOException {
         // ---- loader ----
         DLSUMapFinder.load("dlsu_map.txt");
@@ -52,7 +54,8 @@ public class Week2Test {
         // ---- error handling ----
         DLSUMapFinder.load("no_such_file.txt");
         check("missing file keeps the old map", DLSUMapFinder.n == 15);
-        try (PrintWriter w = new PrintWriter(new FileWriter("bad_map.txt"))) {
+        String bad = "bad_map_test.txt";       // not the demo bad_map.txt
+        try (PrintWriter w = new PrintWriter(new FileWriter(bad))) {
             w.println("PLACE,A,PLACE");
             w.println("PLACE,A,PLACE");           // duplicate place
             w.println("PLACE,B,SPACESHIP");       // unknown type
@@ -63,13 +66,13 @@ public class Week2Test {
             w.println("PATH,B,A,5");              // duplicate pathway
             w.println("HELLO");                   // unknown record
         }
-        DLSUMapFinder.load("bad_map.txt");
+        DLSUMapFinder.load(bad);
         check("bad lines are skipped, good ones kept",
                 DLSUMapFinder.n == 2 && DLSUMapFinder.paths == 1);
-        new File("bad_map.txt").delete();
+        new File(bad).delete();
 
         System.out.println(failed == 0 ? "\nAll tests passed."
                 : "\n" + failed + " test(s) FAILED.");
         System.exit(failed == 0 ? 0 : 1);
     }
-}
+}

@@ -1,20 +1,22 @@
+/** Week 1 checks: the array of places and the circular queue. */
 public class Test {
     static int failed;
 
-
+    /** Print PASS or FAIL for one check and count the failures. */
     static void check(String what, boolean ok) {
         System.out.println((ok ? "PASS  " : "FAIL  ") + what);
         if (!ok) failed++;
     }
 
-
+    /** Run every Week 1 check and print the result. */
     public static void main(String[] args) {
         int max = DLSUMapFinder.MAX;
         DLSUMapFinder.Place[] p = DLSUMapFinder.places;
 
 
         // ---- the array of places ----
-        int a = DLSUMapFinder.addPlace("Henry Sy Hall", 0);int b = DLSUMapFinder.addPlace("  Andrew   STAIRS ", 1);
+        int a = DLSUMapFinder.addPlace("Henry Sy Hall", 0);
+        int b = DLSUMapFinder.addPlace("  Andrew   STAIRS ", 1);
         check("ids are handed out as 0, 1", a == 0 && b == 1);
         check("two places are stored", DLSUMapFinder.n == 2);
         check("name is kept as given", p[0].name.equals("Henry Sy Hall"));

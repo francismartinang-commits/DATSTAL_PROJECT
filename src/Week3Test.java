@@ -22,6 +22,7 @@ public class Week3Test {
         return DLSUMapFinder.bfs(s, t, prev, dist) ? dist[t] : -1;
     }
 
+    /** Run every Week 3 check and print the result. */
     public static void main(String[] args) {
         DLSUMapFinder.load("dlsu_map.txt");
         DLSUMapFinder.sortPlaces();
