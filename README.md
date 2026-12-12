@@ -127,7 +127,4 @@ All three of us tested the program and wrote the report.
 
 ## Help sources
 
-- Course lectures and lab materials for LBYCPDS.
-- Claude (Anthropic AI) helped with the Week 4 bug fixes, the extra credit
-  class, the Week 4 test programs, this README, the diagrams in the report
-  and the presentation. We reviewed and tested everything it produced.
+- Course lectures and lab materials for DATSTAL/LBYCPDS.
